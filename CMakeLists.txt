@@ -38,5 +38,8 @@ target_include_directories( AocSrc PUBLIC src util )
 target_compile_features( AocSrc PUBLIC cxx_std_23 )
 target_link_libraries( AocSrc PRIVATE AocWarnings )
 
+#
+# Actual building
+#
 add_executable ( AdventOfCode2026 main.cpp )
 target_link_libraries( AdventOfCode2026 PRIVATE AocSrc AocWarnings )
